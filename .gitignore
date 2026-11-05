@@ -1,0 +1,11 @@
+# Never upload these to GitHub
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+*.env
+# Your real shop data stays on your laptop
+Data/*
+!Data/my_stock_template.csv
+!Data/README.txt
+Archive/
