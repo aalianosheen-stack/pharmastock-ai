@@ -1,0 +1,11 @@
+Medicine_Name,Batch_No,Stock_Qty,Reorder_Level,Expiry_Date,Cost_Price,Retail_Price,Category
+Panadol 500mg Tab,PN2401,240,100,2027-12-11,2.1,2.9,Analgesic
+Augmentin 625mg Tab,AG2311,18,30,2026-11-26,38.0,46.0,Antibiotic
+Brufen 400mg Tab,BR2402,150,80,2026-11-18,4.2,5.6,Analgesic
+Risek 20mg Cap,RK2309,60,50,2027-05-25,14.5,18.0,GI
+Glucophage 500mg Tab,GL2405,25,60,2027-09-02,3.1,4.0,Diabetes
+Ventolin Inhaler,VT2310,9,10,2026-11-01,380.0,450.0,Respiratory
+Flagyl 400mg Tab,FL2312,300,100,2026-12-01,2.8,3.7,Antibiotic
+Concor 5mg Tab,CC2404,45,40,2027-04-05,16.0,20.5,Cardiac
+ORS Sachet,OR2401,500,200,2027-02-04,12.0,16.0,GI
+Insulin Mixtard 70/30,IM2408,6,10,2026-12-21,1450.0,1650.0,Diabetes
