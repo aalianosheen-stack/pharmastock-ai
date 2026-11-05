@@ -1,0 +1,3 @@
+# Exact versions = the app behaves the same everywhere (and security fixes are deliberate)
+streamlit==1.66.1
+pandas==2.3.3
